@@ -1,0 +1,2 @@
+.aevana-admin .aevana-repeater-row { display: flex; gap: 8px; margin-bottom: 8px; align-items: center; }
+.aevana-admin .aevana-repeater-row input[type="text"] { flex: 1; }
